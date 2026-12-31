@@ -105,3 +105,7 @@ logs
 # Test files (cleaned up)
 test-*.js
 check-*.js
+
+# Secrets: only templates may be committed
+.env*
+!.env*.example
